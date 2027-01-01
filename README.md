@@ -2,6 +2,10 @@
 
 Offline local Markdown reading desk with safe text rendering, outline navigation and standalone HTML export.
 
+[![More free tools](https://img.shields.io/badge/More%20free%20tools-itstudiosoft.com-2678dd?style=for-the-badge)](https://itstudiosoft.com)
+
+Made by **IT Studio Soft**. Want ready-to-use apps for your business? See our programs at [itstudiosoft.com](https://itstudiosoft.com).
+
 ![Screenshot](docs/screenshot.png)
 
 ## Features
